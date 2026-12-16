@@ -37,3 +37,10 @@ Quarto copie le fichier .nojekyll dans docs/ lors du rendu. Avec cette méthode,
 Mercredi 16 décembre 2026 à 23 h 55, selon les consignes du cours. Indiquez dans ce README les liens du site et du dépôt source, le commit à évaluer et les emplacements des deux réalisations. Ajoutez le lien du site dans votre portfolio et indiquez la trace reprise. Déclarez les usages significatifs de l'IA conformément à la page du cours.
 
 Consignes : https://aureliennicosiaulaval.github.io/programmation-pour-la-science-des-donnees/site-personnel.html
+
+## Liens de remise
+
+Lien du site : https://annesophie28.github.io/STT-4230_SiteQuarto_asbis6/
+Lien du dépôt source : https://github.com/AnneSophie28/STT-4230_SiteQuarto_asbis6
+Commit à évaluer : "Initialisation du dépôt pour le dossier"
+Les emplacement des deux réalisations sont précisées dans le site.
