@@ -1,0 +1,6 @@
+---
+title: "Déclaration IA"
+embed-resources: true
+---
+
+Aucun usage significatif de l’IA générative n’a influencé le site remis.

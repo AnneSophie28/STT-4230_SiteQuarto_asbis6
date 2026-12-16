@@ -1,0 +1,93 @@
+[
+  {
+    "objectID": "realisations.html",
+    "href": "realisations.html",
+    "title": "Réalisations",
+    "section": "",
+    "text": "Contexte: Travail réalisé dans le cadre du portfolio du cours STT-4230 (automne 2026), visant à structurer des analyses reproductibles, des fonctions testées, des objets R et des mesures de performance au fil des semaines.\nProduction: Développement d’une classe S3 et de fonctions associées en R (semaines/semaine-11/R/objet_s3_lecture.R, semaines/semaine-11/R/coef_asym_version_2.R, semaines/semaine-11/R/exercices_11.R), accompagnées de tests (semaines/semaine-11/R/tests_coef_asym.R) et d’une démarche d’optimisation mesurée (semaines/semaine-12/mesure_optimisation.R et semaines/semaine-12/analyse_optimisation.md).\nOutils: R, RStudio (.Rproj), Quarto / R Markdown, Git et GitHub.\nValidation ou vérification: Exécution de scripts de test dédiés (tests_coef_asym.R) sur les fonctions/objets S3 et comparaison de mesures d’exécution dans mesure_optimisation.R documentée dans analyse_optimisation.md.\nCe que cette réalisation démontre: Maîtrise de la programmation orientée objet S3 en R, rigueur de vérification par tests, souci d’optimisation appuyé sur des mesures et documentation structurée du raisonnement technique.\nLimite ou amélioration possible: Généraliser davantage les cas limites testés et automatiser l’exécution des tests et benchmarks dans un pipeline reproductible unique.\nTrace source dans le portfolio: semaines/semaine-11/ (R/objet_s3_lecture.R, R/coef_asym_version_2.R, R/tests_coef_asym.R) et semaines/semaine-12/ (mesure_optimisation.R, analyse_optimisation.md) dans le dépôt portfolio-stt4230-asbis6-main."
+  },
+  {
+    "objectID": "realisations.html#réalisation-1-trace-du-portfolio",
+    "href": "realisations.html#réalisation-1-trace-du-portfolio",
+    "title": "Réalisations",
+    "section": "",
+    "text": "Contexte: Travail réalisé dans le cadre du portfolio du cours STT-4230 (automne 2026), visant à structurer des analyses reproductibles, des fonctions testées, des objets R et des mesures de performance au fil des semaines.\nProduction: Développement d’une classe S3 et de fonctions associées en R (semaines/semaine-11/R/objet_s3_lecture.R, semaines/semaine-11/R/coef_asym_version_2.R, semaines/semaine-11/R/exercices_11.R), accompagnées de tests (semaines/semaine-11/R/tests_coef_asym.R) et d’une démarche d’optimisation mesurée (semaines/semaine-12/mesure_optimisation.R et semaines/semaine-12/analyse_optimisation.md).\nOutils: R, RStudio (.Rproj), Quarto / R Markdown, Git et GitHub.\nValidation ou vérification: Exécution de scripts de test dédiés (tests_coef_asym.R) sur les fonctions/objets S3 et comparaison de mesures d’exécution dans mesure_optimisation.R documentée dans analyse_optimisation.md.\nCe que cette réalisation démontre: Maîtrise de la programmation orientée objet S3 en R, rigueur de vérification par tests, souci d’optimisation appuyé sur des mesures et documentation structurée du raisonnement technique.\nLimite ou amélioration possible: Généraliser davantage les cas limites testés et automatiser l’exécution des tests et benchmarks dans un pipeline reproductible unique.\nTrace source dans le portfolio: semaines/semaine-11/ (R/objet_s3_lecture.R, R/coef_asym_version_2.R, R/tests_coef_asym.R) et semaines/semaine-12/ (mesure_optimisation.R, analyse_optimisation.md) dans le dépôt portfolio-stt4230-asbis6-main."
+  },
+  {
+    "objectID": "realisations.html#réalisation-2-projet-ou-module-avancé",
+    "href": "realisations.html#réalisation-2-projet-ou-module-avancé",
+    "title": "Réalisations",
+    "section": "Réalisation 2: projet ou module avancé",
+    "text": "Réalisation 2: projet ou module avancé\nContexte: Projet d’équipe (equipe-04, automne 2026) portant sur l’analyse, la validation de données, la modélisation et la diffusion interactive via une application Shiny (fatigue-ecrans), avec suivi des contributions dans docs/contributions.md et de l’usage de l’IA dans docs/usage-ai.md.\nProduction: Participation au pipeline reproductible (run_all.R, R/donnees.R, scripts/preparer_donnees.R, scripts/modelisation.R), aux sorties de modélisation (outputs/modelisation/coefficients_modele_retenu.csv, outputs/modelisation/diagnostics_modele.png, outputs/modelisation/resume_modelisation.txt) et à l’application Shiny (App/App.R, App/donnees/donnees_propres.rds, déployée via App/rsconnect/shinyapps.io/stt4230/fatigue-ecrans.dcf et scripts/publier_app.r).\nOutils: R, Shiny, testthat (tests/testthat/test-donnees.R), Git et GitHub, shinyapps.io.\nValidation ou vérification: Validation des données (outputs/validation_donnees.txt), tests unitaires avec testthat (tests/testthat/test-donnees.R), inspection des diagnostics de modèle (diagnostics_modele.png) et vérification du chargement des données propres (App/donnees/donnees_propres.rds).\nCe que cette réalisation démontre: Capacité à intégrer préparation de données, modélisation statistique, tests automatisés, travail collaboratif sur Git et déploiement d’une application interactive Shiny.\nLimite ou amélioration possible: Dépendre de jeux de données précalculés/statiques embarqués dans l’application et documenter davantage les cas limites d’entrée utilisateur ou de mise à jour des données.\nTrace source dans le projet ou le module: App/App.R, scripts/modelisation.R, tests/testthat/test-donnees.R et docs/contributions.md dans projet-stt4230-6230-a2026-equipe-04-main."
+  },
+  {
+    "objectID": "realisations.html#justification-technique-courte",
+    "href": "realisations.html#justification-technique-courte",
+    "title": "Réalisations",
+    "section": "Justification technique courte",
+    "text": "Justification technique courte\nChoix technique retenu : Structurer le site avec Quarto (embed-resources: true) pour produire des pages autonomes et publier via GitHub Pages (/docs + .nojekyll), tout en séparant clairement les scripts d’analyse, les tests et l’application Shiny dans des dossiers dédiés."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Anne-Sophie Bissonnette",
+    "section": "",
+    "text": "Étudiante bilingue (français, anglais) au baccalauréat en bio-informatique à l’Université Laval (concentration Génomique et Protéomique), je m’intéresse particulièrement à l’analyse de données transcriptomiques, à la programmation en R et Python et à la valorisation rigoureuse des résultats scientifiques."
+  },
+  {
+    "objectID": "index.html#présentation",
+    "href": "index.html#présentation",
+    "title": "Anne-Sophie Bissonnette",
+    "section": "",
+    "text": "Étudiante bilingue (français, anglais) au baccalauréat en bio-informatique à l’Université Laval (concentration Génomique et Protéomique), je m’intéresse particulièrement à l’analyse de données transcriptomiques, à la programmation en R et Python et à la valorisation rigoureuse des résultats scientifiques."
+  },
+  {
+    "objectID": "index.html#intérêts",
+    "href": "index.html#intérêts",
+    "title": "Anne-Sophie Bissonnette",
+    "section": "Intérêts",
+    "text": "Intérêts\n\nBio-informatique et transcriptomique (Bulk RNA-seq, Single-cell / Single-nuclei RNA-seq)\nAnalyse de données, modélisation statistique et visualisation scientifique en R\nRédaction scientifique et communication des résultats"
+  },
+  {
+    "objectID": "index.html#liens",
+    "href": "index.html#liens",
+    "title": "Anne-Sophie Bissonnette",
+    "section": "Liens",
+    "text": "Liens\n\nGitHub: https://github.com/AnneSophie28\nSite publié: https://vekatsu.shinyapps.io/App_Projet/?fbclid=IwY2xjawWP32ZleHRuA2FlbQIxMQBwZG9mA3NydGMGYXBwX2lkATAAAR8i69HNF4gmiKa4JAdgj1cyNiU1vUYHlyVDIFtSCN3YOhpdEQWIUNBq5Y2Isg_aem_tawV_PQAmM6zFP2TJYZpZw\nCourriel: anne.sophie.bissonnette@gmail.com"
+  },
+  {
+    "objectID": "declaration-ia.html",
+    "href": "declaration-ia.html",
+    "title": "Déclaration IA",
+    "section": "",
+    "text": "Aucun usage significatif de l’IA générative n’a influencé le site remis."
+  },
+  {
+    "objectID": "parcours.html",
+    "href": "parcours.html",
+    "title": "Parcours et compétences",
+    "section": "",
+    "text": "Actuellement en baccalauréat en bio-informatique (concentration Génomique et Protéomique) à l’Université Laval (2024–2027), j’ai développé une solide expérience pratique en analyse transcriptomique en R au Centre de recherche du CHUL (laboratoire du Pr. Étienne Audet-Walsh), d’abord lors d’un stage de 15 semaines à l’été 2026 puis comme auxiliaire de recherche à l’automne 2026. J’y ai traité des jeux de données publiques (Bulk RNA-seq, Single-cell et Single-nuclei RNA-seq), produit des figures et des rapports HTML R Markdown, rédigé et révisé des sections d’article en préparation et rédigé des demandes de bourse à la maîtrise."
+  },
+  {
+    "objectID": "parcours.html#parcours",
+    "href": "parcours.html#parcours",
+    "title": "Parcours et compétences",
+    "section": "",
+    "text": "Actuellement en baccalauréat en bio-informatique (concentration Génomique et Protéomique) à l’Université Laval (2024–2027), j’ai développé une solide expérience pratique en analyse transcriptomique en R au Centre de recherche du CHUL (laboratoire du Pr. Étienne Audet-Walsh), d’abord lors d’un stage de 15 semaines à l’été 2026 puis comme auxiliaire de recherche à l’automne 2026. J’y ai traité des jeux de données publiques (Bulk RNA-seq, Single-cell et Single-nuclei RNA-seq), produit des figures et des rapports HTML R Markdown, rédigé et révisé des sections d’article en préparation et rédigé des demandes de bourse à la maîtrise."
+  },
+  {
+    "objectID": "parcours.html#compétences",
+    "href": "parcours.html#compétences",
+    "title": "Parcours et compétences",
+    "section": "Compétences",
+    "text": "Compétences\n\nBio-informatique et programmation : R, Python, C++, GSEA, GenBank, Linux / Unix, Git / GitHub, SQL, serveurs de calculs\nAnalyse et communication : traitement de données transcriptomiques (Bulk, Single-cell, Single-nuclei RNA-seq), génération de figures, rapports HTML R Markdown, rédaction scientifique, demandes de bourse\nBureautique et langues : Suite Office ; bilingue (français, anglais)"
+  },
+  {
+    "objectID": "parcours.html#expériences-ou-formations",
+    "href": "parcours.html#expériences-ou-formations",
+    "title": "Parcours et compétences",
+    "section": "Expériences ou formations",
+    "text": "Expériences ou formations\n\nBaccalauréat en bio-informatique (concentration Génomique et Protéomique) — Université Laval, Québec (2024–2027)\nDiplôme d’études collégiales en sciences de la nature — Cégep de l’Outaouais, Gatineau (2021–2022)\nAuxiliaire de recherche — Centre de recherche du CHUL, Québec, laboratoire du Pr. Étienne Audet-Walsh (Automne 2026) : traitement de données publiques de transcriptomiques en R (Single-cell / Single-nuclei RNA-seq), rédaction de demandes de bourse à la maîtrise, écriture et révision de sections d’un article en préparation, génération de figures\nStage en bio-informatique (15 semaines) — Centre de recherche du CHUL, Québec, laboratoire du Pr. Étienne Audet-Walsh (Été 2026) : traitement de données publiques de transcriptomiques en R (Bulk RNA-seq, Single-cell RNA-seq), écriture de sections d’un article en préparation, création de fichiers HTML R Markdown des traces d’analyses, génération de figures\nAutres expériences : monitrice de camp de jour au Camp musical Adagio (Étés 2023–2025), tutrice de niveau primaire et secondaire chez Tutorax (2022–2024), commis d’épicerie en vrac au Marché Brut (2024)\nEngagements sociaux : bénévole en cas d’évacuation pour les résidences de l’Université Laval (Automne 2025), tutrice bénévole en français pour le Cégep de l’Outaouais (Hiver 2024)\nBourses et distinctions : lettre d’excellence du Vice-décanat aux études pour une moyenne de 95 % ou plus à un stage de recherche (2026) ; gagnante du 2e prix de présentation orale — Division 1er cycle (Fête de l’été, 150 $), Centre de recherche du CHUL, Axe Endocrinologie – Néphrologie (2026)"
+  }
+]

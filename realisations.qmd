@@ -1,0 +1,41 @@
+---
+title: "Réalisations"
+embed-resources: true
+---
+
+## Réalisation 1: trace du portfolio
+
+Contexte: Travail réalisé dans le cadre du portfolio du cours STT-4230 (automne 2026), visant à structurer des analyses reproductibles, des fonctions testées, des objets R et des mesures de performance au fil des semaines.
+
+Production: Développement d'une classe S3 et de fonctions associées en R (`semaines/semaine-11/R/objet_s3_lecture.R`, `semaines/semaine-11/R/coef_asym_version_2.R`, `semaines/semaine-11/R/exercices_11.R`), accompagnées de tests (`semaines/semaine-11/R/tests_coef_asym.R`) et d'une démarche d'optimisation mesurée (`semaines/semaine-12/mesure_optimisation.R` et `semaines/semaine-12/analyse_optimisation.md`).
+
+Outils: R, RStudio (`.Rproj`), Quarto / R Markdown, Git et GitHub.
+
+Validation ou vérification: Exécution de scripts de test dédiés (`tests_coef_asym.R`) sur les fonctions/objets S3 et comparaison de mesures d'exécution dans `mesure_optimisation.R` documentée dans `analyse_optimisation.md`.
+
+Ce que cette réalisation démontre: Maîtrise de la programmation orientée objet S3 en R, rigueur de vérification par tests, souci d'optimisation appuyé sur des mesures et documentation structurée du raisonnement technique.
+
+Limite ou amélioration possible: Généraliser davantage les cas limites testés et automatiser l'exécution des tests et benchmarks dans un pipeline reproductible unique.
+
+Trace source dans le portfolio: `semaines/semaine-11/` (`R/objet_s3_lecture.R`, `R/coef_asym_version_2.R`, `R/tests_coef_asym.R`) et `semaines/semaine-12/` (`mesure_optimisation.R`, `analyse_optimisation.md`) dans le dépôt `portfolio-stt4230-asbis6-main`.
+
+## Réalisation 2: projet ou module avancé
+
+Contexte: Projet d'équipe (`equipe-04`, automne 2026) portant sur l'analyse, la validation de données, la modélisation et la diffusion interactive via une application Shiny (`fatigue-ecrans`), avec suivi des contributions dans `docs/contributions.md` et de l'usage de l'IA dans `docs/usage-ai.md`.
+
+Production: Participation au pipeline reproductible (`run_all.R`, `R/donnees.R`, `scripts/preparer_donnees.R`, `scripts/modelisation.R`), aux sorties de modélisation (`outputs/modelisation/coefficients_modele_retenu.csv`, `outputs/modelisation/diagnostics_modele.png`, `outputs/modelisation/resume_modelisation.txt`) et à l'application Shiny (`App/App.R`, `App/donnees/donnees_propres.rds`, déployée via `App/rsconnect/shinyapps.io/stt4230/fatigue-ecrans.dcf` et `scripts/publier_app.r`).
+
+Outils: R, Shiny, `testthat` (`tests/testthat/test-donnees.R`), Git et GitHub, shinyapps.io.
+
+Validation ou vérification: Validation des données (`outputs/validation_donnees.txt`), tests unitaires avec `testthat` (`tests/testthat/test-donnees.R`), inspection des diagnostics de modèle (`diagnostics_modele.png`) et vérification du chargement des données propres (`App/donnees/donnees_propres.rds`).
+
+Ce que cette réalisation démontre: Capacité à intégrer préparation de données, modélisation statistique, tests automatisés, travail collaboratif sur Git et déploiement d'une application interactive Shiny.
+
+Limite ou amélioration possible: Dépendre de jeux de données précalculés/statiques embarqués dans l'application et documenter davantage les cas limites d'entrée utilisateur ou de mise à jour des données.
+
+Trace source dans le projet ou le module: `App/App.R`, `scripts/modelisation.R`, `tests/testthat/test-donnees.R` et `docs/contributions.md` dans `projet-stt4230-6230-a2026-equipe-04-main`.
+
+## Justification technique courte
+
+Choix technique retenu : Structurer le site avec Quarto (`embed-resources: true`) pour produire des pages autonomes et publier via GitHub Pages (`/docs` + `.nojekyll`), tout en séparant clairement les scripts d'analyse, les tests et l'application Shiny dans des dossiers dédiés.
+

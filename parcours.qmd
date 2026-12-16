@@ -1,0 +1,24 @@
+---
+title: "Parcours et compétences"
+embed-resources: true
+---
+
+## Parcours
+
+Actuellement en baccalauréat en bio-informatique (concentration Génomique et Protéomique) à l'Université Laval (2024–2027), j'ai développé une solide expérience pratique en analyse transcriptomique en R au Centre de recherche du CHUL (laboratoire du Pr. Étienne Audet-Walsh), d'abord lors d'un stage de 15 semaines à l'été 2026 puis comme auxiliaire de recherche à l'automne 2026. J'y ai traité des jeux de données publiques (Bulk RNA-seq, Single-cell et Single-nuclei RNA-seq), produit des figures et des rapports HTML R Markdown, rédigé et révisé des sections d'article en préparation et rédigé des demandes de bourse à la maîtrise.
+
+## Compétences
+
+- **Bio-informatique et programmation** : R, Python, C++, GSEA, GenBank, Linux / Unix, Git / GitHub, SQL, serveurs de calculs
+- **Analyse et communication** : traitement de données transcriptomiques (Bulk, Single-cell, Single-nuclei RNA-seq), génération de figures, rapports HTML R Markdown, rédaction scientifique, demandes de bourse
+- **Bureautique et langues** : Suite Office ; bilingue (français, anglais)
+
+## Expériences ou formations
+
+- **Baccalauréat en bio-informatique (concentration Génomique et Protéomique)** — Université Laval, Québec (2024–2027)
+- **Diplôme d'études collégiales en sciences de la nature** — Cégep de l'Outaouais, Gatineau (2021–2022)
+- **Auxiliaire de recherche** — Centre de recherche du CHUL, Québec, laboratoire du Pr. Étienne Audet-Walsh (Automne 2026) : traitement de données publiques de transcriptomiques en R (Single-cell / Single-nuclei RNA-seq), rédaction de demandes de bourse à la maîtrise, écriture et révision de sections d'un article en préparation, génération de figures
+- **Stage en bio-informatique (15 semaines)** — Centre de recherche du CHUL, Québec, laboratoire du Pr. Étienne Audet-Walsh (Été 2026) : traitement de données publiques de transcriptomiques en R (Bulk RNA-seq, Single-cell RNA-seq), écriture de sections d'un article en préparation, création de fichiers HTML R Markdown des traces d'analyses, génération de figures
+- **Autres expériences** : monitrice de camp de jour au Camp musical Adagio (Étés 2023–2025), tutrice de niveau primaire et secondaire chez Tutorax (2022–2024), commis d'épicerie en vrac au Marché Brut (2024)
+- **Engagements sociaux** : bénévole en cas d'évacuation pour les résidences de l'Université Laval (Automne 2025), tutrice bénévole en français pour le Cégep de l'Outaouais (Hiver 2024)
+- **Bourses et distinctions** : lettre d'excellence du Vice-décanat aux études pour une moyenne de 95 % ou plus à un stage de recherche (2026) ; gagnante du 2e prix de présentation orale — Division 1er cycle (Fête de l'été, 150 $), Centre de recherche du CHUL, Axe Endocrinologie – Néphrologie (2026)

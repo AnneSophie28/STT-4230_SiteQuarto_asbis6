@@ -1,0 +1,21 @@
+---
+title: "Anne-Sophie Bissonnette"
+embed-resources: true
+---
+
+## Présentation
+
+Étudiante bilingue (français, anglais) au baccalauréat en bio-informatique à l'Université Laval (concentration Génomique et Protéomique), je m'intéresse particulièrement à l'analyse de données
+transcriptomiques, à la programmation en R et Python et à la valorisation rigoureuse des résultats scientifiques.
+
+## Intérêts
+
+- Bio-informatique et transcriptomique (Bulk RNA-seq, Single-cell / Single-nuclei RNA-seq)
+- Analyse de données, modélisation statistique et visualisation scientifique en R
+- Rédaction scientifique et communication des résultats
+
+## Liens
+
+- GitHub: <https://github.com/AnneSophie28>
+- Site publié: <https://vekatsu.shinyapps.io/App_Projet/?fbclid=IwY2xjawWP32ZleHRuA2FlbQIxMQBwZG9mA3NydGMGYXBwX2lkATAAAR8i69HNF4gmiKa4JAdgj1cyNiU1vUYHlyVDIFtSCN3YOhpdEQWIUNBq5Y2Isg_aem_tawV_PQAmM6zFP2TJYZpZw>
+- Courriel: anne.sophie.bissonnette@gmail.com
