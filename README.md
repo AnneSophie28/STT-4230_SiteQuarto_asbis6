@@ -42,5 +42,5 @@ Consignes : https://aureliennicosiaulaval.github.io/programmation-pour-la-scienc
 
 Lien du site : https://annesophie28.github.io/STT-4230_SiteQuarto_asbis6/
 Lien du dépôt source : https://github.com/AnneSophie28/STT-4230_SiteQuarto_asbis6
-Commit à évaluer : "Initialisation du dépôt pour le dossier"
+Commit à évaluer : "Remise du site web Quarto et du dépôt final"
 Les emplacement des deux réalisations sont précisées dans le site.
